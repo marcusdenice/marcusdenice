@@ -64,7 +64,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
   <div>
     <div class="kick">Data intermediary</div>
     <h1>Clear views of public data</h1>
-    <p class="lead">I'm Marcus Denice. I turn raw public records and agency data into clean, fully auditable analysis for local governments, nonprofits and community groups, clearly documented so anyone can read it.</p>
+    <p class="lead">I'm Marcus Denice. I turn raw public records and organizational data into clean, fully auditable analysis for local governments, nonprofits and community groups, clearly documented so anyone can read it.</p>
     <div class="cta"><a class="btn go" href="#helpdesk">Ask a data question</a></div>
   </div>
   <div class="stage"><svg role="img" aria-label="Marcus Denice logo mark: three trees of different heights like a bar chart standing in a marsh, with a heron wading beneath them"><use href="#mark"/></svg></div>
@@ -84,7 +84,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
 </style>
 <section class="band dark" id="pipeline"><div class="wrap">
   <h2>Every number can be traced back to its source</h2>
-  <p>I build every dataset in a three-layer structure called medallion architecture. Raw data is never edited, every change is recorded, and any figure in a report can be followed back to the original source.</p>
+  <p>I process all data through a three-layer pipeline built on the medallion architecture. Raw data is never edited, every change is recorded, and any figure in a report can be traced back to its original source.</p>
   <div class="layers" id="layers"></div>
 </div></section>
 
@@ -258,10 +258,10 @@ footer .btn{border-color:#f7f8f4;color:#f7f8f4}
 <script>
 {
 const $=id=>document.getElementById(id);
-$('layers').innerHTML=[["Bronze","Raw, exactly as received","#d9b48f",["Arrives exactly as it came from the source: a file, an API, a database or another system","Each record stamped with when and how it was loaded","Never edited, so I can always start over"]],
-["Silver","Cleaned and checked","#d5dcd9",["Errors, duplicates and formats fixed","Addresses geocoded, names standardized","Checked so it can be reliably searched, combined and reused","Every change written to a change log"]],
-["Gold","Ready to use","#f1d878",["Summarized into tables, maps and key figures","Built for a specific report, dashboard or metric","Linked back to silver and bronze"]]].map(([a,s,c,l])=>`<div class="layer" style="background:${c}"><h3>${a}</h3><div class="sub">${s}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
-$('svc').innerHTML=[["Auditable databases and pipelines","I design and build databases and data pipelines that gather and clean public and agency data with the bronze, silver and gold structure, so every result can be checked.",""],
+$('layers').innerHTML=[["Bronze","Raw, exactly as received","#d9b48f",["Loaded straight from the source: a file, an API, a database or another system","Each record stamped with when and how it was loaded","Never edited, so it can always be audited"]],
+["Silver","Cleaned and checked","#d5dcd9",["Errors, duplicates and inconsistent formats fixed","Fully standardized, so it can be searched, combined and reused reliably","Every transformation recorded in a change log"]],
+["Gold","Ready to use","#f1d878",["Summarized into tables, maps and key figures","Built for a specific report, dashboard or metric","Every figure traceable back through silver to bronze"]]].map(([a,s,c,l])=>`<div class="layer" style="background:${c}"><h3>${a}</h3><div class="sub">${s}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('svc').innerHTML=[["Auditable databases and pipelines","I design and build databases and pipelines that gather and clean public and organizational data. Each one follows the medallion architecture, so every result can be validated and audited.",""],
 ["Data privacy and security","Depending on project needs, I remove or redact personal information (PII) such as names, addresses, birth dates and ID numbers. I hide small counts that could point to a specific person (small-cell suppression), plus any numbers that would let someone work out a hidden count (complementary suppression). Raw files are encrypted while being sent and while stored, and only the project team can access them.",""],
 ["Clear documentation","Every dataset gets a human-readable data card that anyone can understand.",""],
 ["Analysis and dashboards","Neighborhood profiles, maps, plain-language reports and dashboards built on that clean data, set up so your organization can run and update them on its own.",""],
