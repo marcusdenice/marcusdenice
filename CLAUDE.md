@@ -3,7 +3,7 @@
 ## What this is
 The business website for **Marcus Denice**, a sole proprietor working as a public data intermediary.
 Tagline: "Clear views of public data."
-The site is one self-contained file, `index.html`, hosted on GitHub Pages from the `marcusdenice/marcusdenice` repo (single `main` branch). `logo.png` is the link-preview image. Saved `.mhtml` working files are git-ignored and must not be published.
+The site is one self-contained file, `index.html`, hosted on GitHub Pages at https://denicedata.com from the `marcusdenice/marcusdenice.github.io` repo (single `main` branch; renamed from `marcusdenice` in December 2026). Because it is the user-site repo, every project repo with Pages turned on is served at `denicedata.com/<repo-name>`. The `CNAME` file holds the domain. `logo.png` is the link-preview image. Saved `.mhtml` working files are git-ignored and must not be published.
 
 ## The business
 - Cleans and analyzes raw public and agency data for local governments, nonprofits, foundations and community groups across the US.
@@ -14,7 +14,8 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages from t
   3. **Clear, human-readable documentation:** a "data card" for every dataset. The card on the site is a sample format. Marcus has his own documentation formula that should replace it.
   4. **Analysis and dashboards:** neighborhood profiles, maps and reports.
   5. **Database and dashboard builds:** consulting to design and build databases and dashboards for an organization. (Replaced the data literacy service and free tutorial in December 2026.)
-  6. **Consulting** for organizations building their own data services. This one is optional and may be removed.
+  6. **Grant and compliance reporting:** preparing the data for grant applications and local, state and federal reporting requirements (the data, not grant writing).
+  7. **Consulting** for organizations building their own data services. This one is optional and may be removed.
 - Ways to work together: a free help desk (up to 2 hours per request), fixed-fee projects, monthly retainers and consulting. (Training workshops were removed in December 2026.)
 
 ## Brand
@@ -44,7 +45,7 @@ Header and navigation → hero → audit trail (medallion layers) → services �
 - Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
 - Connect the help desk form to a form service such as Formspree or a Google Form. It is not connected yet.
 - Replace the hello@yourdomain.org placeholder email.
-- Set up a custom domain (the first choice is marcusdenice.com) under Settings → Pages.
+- Finish connecting denicedata.com: DNS records at the domain company, then turn on Enforce HTTPS under Settings → Pages.
 - Swap the sample data card for Marcus's own documentation formula.
 
 ## Rules
