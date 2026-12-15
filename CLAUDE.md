@@ -11,7 +11,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages at htt
 - Services:
   1. **Auditable databases and pipelines** (includes designing and building databases) using the medallion structure: bronze (raw, untouched), silver (cleaned and checked, with every change logged) and gold (analysis-ready). Any figure can be traced back to its raw source.
   2. **Data privacy and security:** removing or redacting PII (with plain examples), small-cell and complementary suppression, secure handling (worded generically on the site; encryption no longer named). No hashing. (No SFTP set up yet, so don't name it.)
-  3. **Clear, human-readable documentation:** a "data card" for every dataset, also offered on its own for data a client already has. The card on the site is a real card for the palm oil project (v1.0), using the six original sections. Marcus has his own documentation formula that the card should be reworked to follow.
+  3. **Clear, human-readable documentation:** plain-language documentation for every dataset, also offered on its own for data a client already has. Its services card is titled "Documentation written for people, not machines". The separate Documentation section and palm oil data card were removed in December 2026; documentation will be added to each project instead, following Marcus's own documentation formula.
   4. **Analysis and dashboards:** data profiles, maps, reports and dashboards the organization can run and update itself. (The separate "Database and dashboard builds" service was merged into 1 and 4 in December 2026.)
   5. **Grant and compliance reporting:** preparing the data for grant applications and local, state and federal reporting requirements (the data, not grant writing).
   6. **Consulting** for organizations building their own data services. This one is optional and may be removed.
@@ -38,13 +38,13 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages at htt
 - The page supports light and dark mode through CSS `light-dark()` variables.
 
 ## Page sections
-Header and navigation → hero → medallion layers (bronze, silver and gold cards; the separate audit-trail row was removed) → services → documentation (data card) → projects (three real projects, each with a live page and an "About this project" dropdown; GitHub code links were removed in December 2026 so visitors are not sent to GitHub, and code samples will be added to each project later) → free help desk form → working together (steps and tiers) → about → footer and contact.
+Header and navigation → hero → medallion layers (bronze, silver and gold cards; the separate audit-trail row was removed) → services → projects (three real projects, each with a live page and an "About this project" dropdown; GitHub code links were removed in December 2026 so visitors are not sent to GitHub, and code samples will be added to each project later) → free help desk form → working together (steps and tiers) → about → footer and contact.
 
 ## Still to do
 - Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
 - Connect the help desk form to a form service such as Formspree or a Google Form. It is not connected yet.
 - Finish connecting denicedata.com: DNS records at the domain company, then turn on Enforce HTTPS under Settings → Pages.
-- Rework the palm oil data card to follow Marcus's own documentation formula.
+- Add documentation to each project in the Projects section (following Marcus's own documentation formula).
 
 ## Rules
 - The site speaks as "I" (Marcus works alone). Keep "we" only for the visitor's own words or things done together with a client.
