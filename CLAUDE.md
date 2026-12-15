@@ -11,7 +11,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages at htt
 - Services:
   1. **Auditable databases and pipelines** (includes designing and building databases) using the medallion structure: bronze (raw, untouched), silver (cleaned and checked, with every change logged) and gold (analysis-ready). Any figure can be traced back to its raw source.
   2. **Data privacy and security:** removing or redacting PII (with plain examples), small-cell and complementary suppression, encrypted transfer and storage. No hashing. (No SFTP set up yet, so don't name it.)
-  3. **Clear, human-readable documentation:** a "data card" for every dataset. The card on the site is a sample format. Marcus has his own documentation formula that should replace it.
+  3. **Clear, human-readable documentation:** a "data card" for every dataset. The card on the site is a real card for the palm oil project (v1.0), using the six original sections. Marcus has his own documentation formula that the card should be reworked to follow.
   4. **Analysis and dashboards:** neighborhood profiles, maps, reports and dashboards the organization can run and update itself. (The separate "Database and dashboard builds" service was merged into 1 and 4 in December 2026.)
   5. **Grant and compliance reporting:** preparing the data for grant applications and local, state and federal reporting requirements (the data, not grant writing).
   6. **Consulting** for organizations building their own data services. This one is optional and may be removed.
@@ -45,7 +45,7 @@ Header and navigation → hero → medallion layers (bronze, silver and gold car
 - Connect the help desk form to a form service such as Formspree or a Google Form. It is not connected yet.
 - Replace the hello@yourdomain.org placeholder email.
 - Finish connecting denicedata.com: DNS records at the domain company, then turn on Enforce HTTPS under Settings → Pages.
-- Swap the sample data card for Marcus's own documentation formula.
+- Rework the palm oil data card to follow Marcus's own documentation formula.
 
 ## Rules
 - The site speaks as "I" (Marcus works alone). Keep "we" only for the visitor's own words or things done together with a client.
