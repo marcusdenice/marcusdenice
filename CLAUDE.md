@@ -38,7 +38,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages at htt
 - The page supports light and dark mode through CSS `light-dark()` variables.
 
 ## Page sections
-Header and navigation → hero → medallion layers (bronze, silver and gold cards; the separate audit-trail row was removed) → services → documentation (data card) → projects (three real projects, each with live page, code link and an "About this project" dropdown) → free help desk form → working together (steps and tiers) → about → footer and contact.
+Header and navigation → hero → medallion layers (bronze, silver and gold cards; the separate audit-trail row was removed) → services → documentation (data card) → projects (three real projects, each with a live page and an "About this project" dropdown; GitHub code links were removed in December 2026 so visitors are not sent to GitHub, and code samples will be added to each project later) → free help desk form → working together (steps and tiers) → about → footer and contact.
 
 ## Still to do
 - Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
