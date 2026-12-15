@@ -112,7 +112,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
   <div>
     <h2>Documentation written for people, not machines</h2>
     <p>Every dataset I publish comes with plain-language documentation that says what the data is, where it came from, what each field means, and how it moved through the medallion layers.</p>
-<p>Public data should be clear and accessible to everyone.</p>
+    <p>Documentation is also a service on its own. If your organization has data that few people understand, I'll write clear documentation for it, whether or not I built the data.</p>
     <p class="note">A real data card from my <a href="https://denicedata.com/palm-oil/">palm oil project</a>.</p>
   </div>
   <div class="card"><header><b>Palm oil in US packaged foods</b>Data card · version 1.0</header><dl id="card"></dl></div>
@@ -263,7 +263,7 @@ $('layers').innerHTML=[["Bronze","Raw, exactly as received","#d9b48f",["Loaded s
 ["Gold","Ready to use","#f1d878",["Summarized into tables, maps and key figures","Built for a specific report, dashboard or metric","Every figure traceable back through silver to bronze"]]].map(([a,s,c,l])=>`<div class="layer" style="background:${c}"><h3>${a}</h3><div class="sub">${s}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 $('svc').innerHTML=[["Auditable databases and pipelines","I design and build databases and pipelines that gather and clean public and organizational data. Each one follows the medallion architecture, so every result can be validated and audited.",""],
 ["Data privacy and security","Depending on project needs, I remove or redact personal information (PII) such as names, addresses, birth dates and ID numbers. I hide small counts that could point to a specific person (small-cell suppression), plus any numbers that would let someone work out a hidden count (complementary suppression). Raw files are encrypted while being sent and while stored, and only the project team can access them.",""],
-["Clear documentation","Every dataset gets a human-readable data card that anyone can understand.",""],
+["Clear documentation","Every dataset I build comes with a human-readable data card that anyone can understand. I also document data you already have, so your staff, partners and the public know what it is, where it came from and how to use it.",""],
 ["Analysis and dashboards","Neighborhood profiles, maps, plain-language reports and dashboards built on that clean data, set up so your organization can run and update them on its own.",""],
 ["Grant and compliance reporting","I prepare the data for grant applications and for local, state and federal reporting requirements. That means pulling the right numbers, checking them against the requirements and documenting where every figure comes from.",""],
 ["Build your own data service","Consulting for organizations and governments setting up their own data pipelines and documentation.",""]].map(([t,d,o])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
