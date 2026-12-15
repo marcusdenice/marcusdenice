@@ -249,8 +249,8 @@ footer .btn{border-color:#f7f8f4;color:#f7f8f4}
   <div>
     <div class="fl"><svg aria-hidden="true"><use href="#mark"/></svg>Marcus Denice</div>
     <h2>Let's get a clear view</h2>
-    <p>Email: hello@yourdomain.org</p>
-    <p class="note" style="color:#a9bfb1">Placeholder address. Replace with yours.</p>
+    <p>Email: <a id="email" style="color:#f7f8f4" data-u="marcus" data-d="denicedata.com">marcus [at] denicedata [dot] com</a></p>
+    <script>{const e=document.getElementById('email'),a=e.dataset.u+'@'+e.dataset.d;e.href='mailto:'+a;e.textContent=a}</script>
   </div>
   <a class="btn" href="#helpdesk">Start a request</a>
 </div></footer>

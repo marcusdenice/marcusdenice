@@ -43,7 +43,6 @@ Header and navigation → hero → medallion layers (bronze, silver and gold car
 ## Still to do
 - Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
 - Connect the help desk form to a form service such as Formspree or a Google Form. It is not connected yet.
-- Replace the hello@yourdomain.org placeholder email.
 - Finish connecting denicedata.com: DNS records at the domain company, then turn on Enforce HTTPS under Settings → Pages.
 - Rework the palm oil data card to follow Marcus's own documentation formula.
 
