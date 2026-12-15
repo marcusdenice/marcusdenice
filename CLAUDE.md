@@ -14,7 +14,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages from t
   3. **Analysis and dashboards:** neighborhood profiles, maps and reports.
   4. **Database and dashboard builds:** consulting to design and build databases and dashboards for an organization. (Replaced the data literacy service and free tutorial in December 2026.)
   5. **Consulting** for organizations building their own data services. This one is optional and may be removed.
-- Ways to work together: a free help desk (up to 2 hours per request), fixed-fee projects, monthly retainers, training workshops and consulting.
+- Ways to work together: a free help desk (up to 2 hours per request), fixed-fee projects, monthly retainers and consulting. (Training workshops were removed in December 2026.)
 
 ## Brand
 - Logo: three trees of different heights, like a bar chart, standing in a marsh with a heron wading beneath them. It is an inline SVG `<symbol id="mark">` that is reused across the page.

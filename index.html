@@ -97,7 +97,6 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
 <style>
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;margin-top:28px}
 .svc div{border-top:3px solid var(--ink);padding-top:16px}
-.svc .opt{font-size:13px;font-weight:700;color:var(--blue)}
 </style>
 <section class="band" id="services"><div class="wrap">
   <h2>What I do</h2>
@@ -240,7 +239,7 @@ form button{font:700 16px Manrope,sans-serif;min-height:44px;border-radius:999px
   <div>
     <h2>About</h2>
     <p>I'm Marcus Denice, an independent public data intermediary. My work rests on a simple idea: public data belongs to the public, and everyone should have access to clear, reliable public data.</p>
-    <p>I've worked with data in both the public and private sectors, and I've seen how much of it exists and how much it should be shaping public policy. I started this work to build clean, well-documented data that anyone can find, understand and use.</p>
+    <p>I've worked with data for over six years in both the public and private sectors, and I've seen how much of it exists and how much it should be shaping public policy. I started this work to build clean, well-documented data that anyone can find, understand and use.</p>
   </div>
 </div></section>
 
@@ -272,11 +271,11 @@ $('svc').innerHTML=[["Auditable data pipelines","I gather and clean public and a
 ["Clear documentation","Every dataset gets a human-readable data card that anyone can understand.",""],
 ["Analysis and dashboards","Neighborhood profiles, maps, dashboards and plain-language reports built on that clean data.",""],
 ["Database and dashboard builds","Consulting to design and build databases and dashboards your organization can run and update on its own.",""],
-["Build your own data service","Consulting for organizations and governments setting up their own data pipelines and documentation.","Consulting"]].map(([t,d,o])=>`<div>${o?`<div class="opt">${o}</div>`:''}<h3>${t}</h3><p>${d}</p></div>`).join('');
+["Build your own data service","Consulting for organizations and governments setting up their own data pipelines and documentation.",""]].map(([t,d,o])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
 $('card').innerHTML=[["In one sentence","Court eviction filings in the county, counted by census tract and year."],["Where it came from","County civil court case export, pulled 3 January 2026."],["What each column means","Tract ID, year, number of filings, filings per 100 renter households."],["What I changed","Removed 38 duplicate cases, matched 97% of addresses to a tract. Full change log linked."],["What it can't tell you","Filings are not completed evictions, and informal evictions are not counted."],["How to cite it","Marcus Denice, Eviction filings by census tract, v1.2, 2026."]].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
 $('qs').innerHTML=["What share of renters in our zip code are cost-burdened?","Can you map where our clients live?","Is this statistic in the news accurate?","What data should we cite in our grant application?"].map(x=>`<li>${x}</li>`).join('');
-$('steps').innerHTML=[["Ask","Send a request or book a free call."],["Scope","We agree on questions, data, timeline and cost."],["Build","Bronze, silver and gold layers, checked at each step."],["Deliver","Findings, data card, code and a walkthrough."]].map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('');
-$('tiers').innerHTML=[["Help desk","Free","Quick questions, up to 2 hours."],["Projects","Fixed fee","Reports, maps or dashboards with a set scope."],["Data partner","Monthly retainer","Ongoing pipelines and analysis for one organization."],["Training","Per workshop","Data literacy for staff, boards and residents."],["Consulting","Per engagement","Help building your own data service."]].map(([a,k,d])=>`<div class="tier"><div class="k">${k}</div><h3>${a}</h3><p style="margin:0">${d}</p></div>`).join('');
+$('steps').innerHTML=[["Ask","Send a request or book a free call."],["Scope","We agree on questions, data, timeline and cost."],["Build","Bronze, silver and gold layers, checked at each step."],["Deliver","Findings, data documentation, code and a walkthrough of the deliverables."]].map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('');
+$('tiers').innerHTML=[["Help desk","Free","Quick questions, up to 2 hours."],["Projects","Fixed fee","Reports, maps or dashboards with a set scope."],["Data partner","Monthly retainer","Ongoing pipelines and analysis for one organization."],["Consulting","Per engagement","Help building your own data service."]].map(([a,k,d])=>`<div class="tier"><div class="k">${k}</div><h3>${a}</h3><p style="margin:0">${d}</p></div>`).join('');
 const root=document.documentElement,dark=()=>(root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))=='dark';
 const label=()=>{$('theme').textContent=dark()?'Light mode':'Dark mode'};label();
 $('theme').addEventListener('click',()=>{root.dataset.theme=dark()?'light':'dark';label()});
