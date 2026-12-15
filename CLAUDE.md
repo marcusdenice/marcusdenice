@@ -10,7 +10,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages from t
 - Modeled on the local data intermediaries in the National Neighborhood Indicators Partnership (NNIP), but this is an independent business, not an NNIP partner.
 - Services:
   1. **Auditable data pipelines** using the medallion structure: bronze (raw, untouched), silver (cleaned and checked, with every change logged) and gold (analysis-ready). Any figure can be traced back to its raw source.
-  2. **Data privacy and security:** removing, redacting or hashing PII, suppressing small counts below a threshold, encrypted transfer and storage. (No SFTP set up yet, so don't name it.)
+  2. **Data privacy and security:** removing or redacting PII (with plain examples), small-cell and complementary suppression, encrypted transfer and storage. No hashing. (No SFTP set up yet, so don't name it.)
   3. **Clear, human-readable documentation:** a "data card" for every dataset. The card on the site is a sample format. Marcus has his own documentation formula that should replace it.
   4. **Analysis and dashboards:** neighborhood profiles, maps and reports.
   5. **Database and dashboard builds:** consulting to design and build databases and dashboards for an organization. (Replaced the data literacy service and free tutorial in December 2026.)
