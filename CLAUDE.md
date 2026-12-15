@@ -1,0 +1,53 @@
+# Marcus Denice: Data Intermediary website
+
+## What this is
+The business website for **Marcus Denice**, a sole proprietor working as a public data intermediary.
+Tagline: "Clear views of public data."
+The site is one self-contained file, `index.html`, hosted on GitHub Pages.
+
+## The business
+- Cleans and analyzes raw public and agency data for local governments, nonprofits, foundations and community groups across the US.
+- Modeled on the local data intermediaries in the National Neighborhood Indicators Partnership (NNIP), but this is an independent business, not an NNIP partner.
+- Services:
+  1. **Auditable data pipelines** using the medallion structure: bronze (raw, untouched), silver (cleaned and checked, with every change logged) and gold (analysis-ready). Any figure can be traced back to its raw source.
+  2. **Clear, human-readable documentation:** a "data card" for every dataset. The card on the site is a sample format. Marcus has his own documentation formula that should replace it.
+  3. **Analysis and dashboards:** neighborhood profiles, maps and reports.
+  4. **Data literacy:** a free tutorial on the site and paid workshops.
+  5. **Consulting** for organizations building their own data services. This one is optional and may be removed.
+- Ways to work together: a free help desk (up to 2 hours per request), fixed-fee projects, monthly retainers, training workshops and consulting.
+
+## Brand
+- Logo: three trees of different heights, like a bar chart, standing in a marsh with a heron wading beneath them. It is an inline SVG `<symbol id="mark">` that is reused across the page.
+- Lockup: "Marcus Denice" in Manrope 700, with "DATA INTERMEDIARY" in small spaced capitals in Moss underneath.
+- Font: Manrope (Google Fonts).
+- Colors:
+
+  | Name | Hex | Use |
+  |---|---|---|
+  | Forest | #1F4D3A | Main color |
+  | Moss | #3F7A55 | Canopy shade, descriptor text |
+  | Leaf | #5E9B6C | Canopy |
+  | Sage | #8CBF97 | Highlights |
+  | Marsh | #4F8FB0 | Water |
+  | Deep water | #1F5A7A | Water line, links |
+  | Bark | #6B5440 | Trunks |
+  | Heron slate | #2E3B47 | Heron, body text |
+  | Mist | #F7F8F4 | Light background |
+
+- The page supports light and dark mode through CSS `light-dark()` variables.
+
+## Page sections
+Header and navigation → hero → audit trail (medallion layers) → services → documentation (data card) → "Learn to read data" tutorial (six tabbed guides, some interactive) → projects → free help desk form → working together (steps and tiers) → about → footer and contact.
+
+## Still to do
+- Replace the three sample project cards with links to Marcus's existing GitHub Pages projects.
+- Connect the help desk form to a form service such as Formspree or a Google Form. It is not connected yet.
+- Add a photo and bio in the About section.
+- Replace the hello@yourdomain.org placeholder email.
+- Set up a custom domain (the first choice is marcusdenice.com) under Settings → Pages.
+- Swap the sample data card for Marcus's own documentation formula.
+- Decide whether the site should speak as "we" or "I". It currently uses "we".
+
+## Rules
+- Never invent clients, testimonials, credentials or results.
+- Keep example numbers labeled as examples.
