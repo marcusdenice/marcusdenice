@@ -12,7 +12,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages from t
   1. **Auditable data pipelines** using the medallion structure: bronze (raw, untouched), silver (cleaned and checked, with every change logged) and gold (analysis-ready). Any figure can be traced back to its raw source.
   2. **Clear, human-readable documentation:** a "data card" for every dataset. The card on the site is a sample format. Marcus has his own documentation formula that should replace it.
   3. **Analysis and dashboards:** neighborhood profiles, maps and reports.
-  4. **Data literacy:** a free tutorial on the site and paid workshops.
+  4. **Database and dashboard builds:** consulting to design and build databases and dashboards for an organization. (Replaced the data literacy service and free tutorial in December 2026.)
   5. **Consulting** for organizations building their own data services. This one is optional and may be removed.
 - Ways to work together: a free help desk (up to 2 hours per request), fixed-fee projects, monthly retainers, training workshops and consulting.
 
@@ -37,7 +37,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages from t
 - The page supports light and dark mode through CSS `light-dark()` variables.
 
 ## Page sections
-Header and navigation → hero → audit trail (medallion layers) → services → documentation (data card) → "Learn to read data" tutorial (six tabbed guides, some interactive) → projects (three real projects, each with live page, code link and an "About this project" dropdown) → free help desk form → working together (steps and tiers) → about → footer and contact.
+Header and navigation → hero → audit trail (medallion layers) → services → documentation (data card) → projects (three real projects, each with live page, code link and an "About this project" dropdown) → free help desk form → working together (steps and tiers) → about → footer and contact.
 
 ## Still to do
 - Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
