@@ -3,7 +3,7 @@
 ## What this is
 The business website for **Marcus Denice**, a sole proprietor working as a public data intermediary.
 Tagline: "Clear views of public data."
-The site is one self-contained file, `index.html`, hosted on GitHub Pages.
+The site is one self-contained file, `index.html`, hosted on GitHub Pages from the `marcusdenice/marcusdenice` repo (single `main` branch). `logo.png` is the link-preview image. Saved `.mhtml` working files are git-ignored and must not be published.
 
 ## The business
 - Cleans and analyzes raw public and agency data for local governments, nonprofits, foundations and community groups across the US.
@@ -37,10 +37,10 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages.
 - The page supports light and dark mode through CSS `light-dark()` variables.
 
 ## Page sections
-Header and navigation → hero → audit trail (medallion layers) → services → documentation (data card) → "Learn to read data" tutorial (six tabbed guides, some interactive) → projects → free help desk form → working together (steps and tiers) → about → footer and contact.
+Header and navigation → hero → audit trail (medallion layers) → services → documentation (data card) → "Learn to read data" tutorial (six tabbed guides, some interactive) → projects (three real projects, each with live page, code link and an "About this project" dropdown) → free help desk form → working together (steps and tiers) → about → footer and contact.
 
 ## Still to do
-- Replace the three sample project cards with links to Marcus's existing GitHub Pages projects.
+- Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
 - Connect the help desk form to a form service such as Formspree or a Google Form. It is not connected yet.
 - Add a photo and bio in the About section.
 - Replace the hello@yourdomain.org placeholder email.
