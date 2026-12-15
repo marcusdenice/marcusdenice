@@ -9,13 +9,12 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages at htt
 - Cleans and analyzes raw public and agency data for local governments, nonprofits, foundations and community groups across the US.
 - Modeled on the local data intermediaries in the National Neighborhood Indicators Partnership (NNIP), but this is an independent business, not an NNIP partner.
 - Services:
-  1. **Auditable data pipelines** using the medallion structure: bronze (raw, untouched), silver (cleaned and checked, with every change logged) and gold (analysis-ready). Any figure can be traced back to its raw source.
+  1. **Auditable databases and pipelines** (includes designing and building databases) using the medallion structure: bronze (raw, untouched), silver (cleaned and checked, with every change logged) and gold (analysis-ready). Any figure can be traced back to its raw source.
   2. **Data privacy and security:** removing or redacting PII (with plain examples), small-cell and complementary suppression, encrypted transfer and storage. No hashing. (No SFTP set up yet, so don't name it.)
   3. **Clear, human-readable documentation:** a "data card" for every dataset. The card on the site is a sample format. Marcus has his own documentation formula that should replace it.
-  4. **Analysis and dashboards:** neighborhood profiles, maps and reports.
-  5. **Database and dashboard builds:** consulting to design and build databases and dashboards for an organization. (Replaced the data literacy service and free tutorial in December 2026.)
-  6. **Grant and compliance reporting:** preparing the data for grant applications and local, state and federal reporting requirements (the data, not grant writing).
-  7. **Consulting** for organizations building their own data services. This one is optional and may be removed.
+  4. **Analysis and dashboards:** neighborhood profiles, maps, reports and dashboards the organization can run and update itself. (The separate "Database and dashboard builds" service was merged into 1 and 4 in December 2026.)
+  5. **Grant and compliance reporting:** preparing the data for grant applications and local, state and federal reporting requirements (the data, not grant writing).
+  6. **Consulting** for organizations building their own data services. This one is optional and may be removed.
 - Ways to work together: a free help desk (up to 2 hours per request), fixed-fee projects, monthly retainers and consulting. (Training workshops were removed in December 2026.)
 
 ## Brand
@@ -39,7 +38,7 @@ The site is one self-contained file, `index.html`, hosted on GitHub Pages at htt
 - The page supports light and dark mode through CSS `light-dark()` variables.
 
 ## Page sections
-Header and navigation → hero → audit trail (medallion layers) → services → documentation (data card) → projects (three real projects, each with live page, code link and an "About this project" dropdown) → free help desk form → working together (steps and tiers) → about → footer and contact.
+Header and navigation → hero → medallion layers (bronze, silver and gold cards; the separate audit-trail row was removed) → services → documentation (data card) → projects (three real projects, each with live page, code link and an "About this project" dropdown) → free help desk form → working together (steps and tiers) → about → footer and contact.
 
 ## Still to do
 - Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
