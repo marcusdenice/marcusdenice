@@ -42,7 +42,6 @@ Header and navigation → hero → audit trail (medallion layers) → services �
 ## Still to do
 - Write the "About this project" text for each project card (palm oil, Vermont vacancies, Blue Ridge Parkway). Each is marked with a `PLACEHOLDER` comment in `index.html`.
 - Connect the help desk form to a form service such as Formspree or a Google Form. It is not connected yet.
-- Add a photo and bio in the About section.
 - Replace the hello@yourdomain.org placeholder email.
 - Set up a custom domain (the first choice is marcusdenice.com) under Settings → Pages.
 - Swap the sample data card for Marcus's own documentation formula.
