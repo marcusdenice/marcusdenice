@@ -47,7 +47,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
 </style>
 <header><div class="wrap">
   <a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span>Marcus Denice<small>Data intermediary</small></span></a>
-  <nav aria-label="Main"><a href="#pipeline">How we work</a><a href="#docs">Documentation</a><a href="#learn">Learn data</a><a href="#work">Projects</a><a href="#helpdesk">Help desk</a><a href="#about">About</a></nav>
+  <nav aria-label="Main"><a href="#pipeline">How I work</a><a href="#docs">Documentation</a><a href="#learn">Learn data</a><a href="#work">Projects</a><a href="#helpdesk">Help desk</a><a href="#about">About</a></nav>
   <button id="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
 </div></header>
 
@@ -64,7 +64,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
   <div>
     <div class="kick">Data intermediary</div>
     <h1>Clear views of public data</h1>
-    <p class="lead">Marcus Denice turns raw public records and agency data into clean, fully auditable analysis for local governments, nonprofits and community groups, documented so anyone can read it.</p>
+    <p class="lead">I'm Marcus Denice. I turn raw public records and agency data into clean, fully auditable analysis for local governments, nonprofits and community groups, documented so anyone can read it.</p>
     <div class="cta"><a class="btn go" href="#helpdesk">Ask a data question</a><a class="btn" href="#learn">Learn to read data</a></div>
   </div>
   <div class="stage"><svg role="img" aria-label="Marcus Denice logo mark: three trees of different heights like a bar chart standing in a marsh, with a heron wading beneath them"><use href="#mark"/></svg></div>
@@ -86,7 +86,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
 </style>
 <section class="band dark" id="pipeline"><div class="wrap">
   <h2>Every number can be traced back to its source</h2>
-  <p>We build every dataset in three layers, a structure called medallion architecture. Raw data is never edited, every change is recorded, and any figure in a report can be followed back to the original file.</p>
+  <p>I build every dataset in three layers, a structure called medallion architecture. Raw data is never edited, every change is recorded, and any figure in a report can be followed back to the original file.</p>
   <div class="layers" id="layers"></div>
   <div class="trail" aria-label="Example audit trail"><strong>Audit trail:</strong><span>Gold: 412 eviction filings in Tract 4012, 2025</span>→<span>Silver: 412 cleaned, geocoded records</span>→<span>Bronze: county court export, pulled 3 Jan 2026</span></div>
   <p class="note" style="color:#a9bfb1;margin-top:10px">Made-up example figures.</p>
@@ -98,7 +98,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
 .svc .opt{font-size:13px;font-weight:700;color:var(--blue)}
 </style>
 <section class="band" id="services"><div class="wrap">
-  <h2>What we do</h2>
+  <h2>What I do</h2>
   <div class="svc" id="svc"></div>
 </div></section>
 
@@ -116,7 +116,7 @@ nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--blue)}
 <section class="band" id="docs"><div class="wrap dc">
   <div>
     <h2>Documentation written for people, not machines</h2>
-    <p>Every dataset we publish comes with a data card: a plain-language page that says what the data is, where it came from, what we changed and what it can't tell you.</p>
+    <p>Every dataset I publish comes with a data card: a plain-language page that says what the data is, where it came from, what I changed and what it can't tell you.</p>
     <p>You shouldn't need to be an analyst to know whether you can trust a number.</p>
     <p class="note">Sample format. Replace the fields with your own documentation formula.</p>
   </div>
@@ -231,7 +231,7 @@ form button{font:700 16px Manrope,sans-serif;min-height:44px;border-radius:999px
     <label for="o">Organization<input id="o" autocomplete="organization"></label>
     <label for="e">Email<input id="e" type="email" required autocomplete="email"></label>
     <label for="t">I need help with<select id="t"><option>A quick data question</option><option>A project or analysis</option><option>Data training for my team</option><option>Building our own data service</option></select></label>
-    <label for="q">Tell us more<textarea id="q" rows="4" required></textarea></label>
+    <label for="q">Tell me more<textarea id="q" rows="4" required></textarea></label>
     <button type="submit">Send request</button>
     <p id="ok" role="status">Thanks. This sample form isn't connected yet, so nothing was sent.</p>
     <p class="note" style="margin:0">Connect this form to a form service before launch.</p>
@@ -287,15 +287,15 @@ footer .btn{border-color:#f7f8f4;color:#f7f8f4}
 <script>
 {
 const $=id=>document.getElementById(id);
-$('layers').innerHTML=[["Bronze","Raw, exactly as received","#d9b48f",["Original files saved untouched","Source, date and method of pulling logged","Never edited, so we can always start over"]],
+$('layers').innerHTML=[["Bronze","Raw, exactly as received","#d9b48f",["Original files saved untouched","Source, date and method of pulling logged","Never edited, so I can always start over"]],
 ["Silver","Cleaned and checked","#d5dcd9",["Errors, duplicates and formats fixed","Addresses geocoded, names standardized","Every change written to a change log"]],
 ["Gold","Ready to use","#f1d878",["Indicators, tables and maps","Feeds reports and dashboards","Linked back to silver and bronze"]]].map(([a,s,c,l])=>`<div class="layer" style="background:${c}"><h3>${a}</h3><div class="sub">${s}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
-$('svc').innerHTML=[["Auditable data pipelines","We gather and clean public and agency data with the bronze, silver and gold structure, so every result can be checked.",""],
+$('svc').innerHTML=[["Auditable data pipelines","I gather and clean public and agency data with the bronze, silver and gold structure, so every result can be checked.",""],
 ["Clear documentation","Every dataset gets a human-readable data card that anyone can understand.",""],
 ["Analysis and dashboards","Neighborhood profiles, maps, dashboards and plain-language reports built on that clean data.",""],
 ["Data literacy","Free guides on this site, plus workshops that teach staff and residents to read and question data.",""],
 ["Build your own data service","Consulting for organizations and governments setting up their own data pipelines and documentation.","Consulting"]].map(([t,d,o])=>`<div>${o?`<div class="opt">${o}</div>`:''}<h3>${t}</h3><p>${d}</p></div>`).join('');
-$('card').innerHTML=[["In one sentence","Court eviction filings in the county, counted by census tract and year."],["Where it came from","County civil court case export, pulled 3 January 2026."],["What each column means","Tract ID, year, number of filings, filings per 100 renter households."],["What we changed","Removed 38 duplicate cases, matched 97% of addresses to a tract. Full change log linked."],["What it can't tell you","Filings are not completed evictions, and informal evictions are not counted."],["How to cite it","Marcus Denice, Eviction filings by census tract, v1.2, 2026."]].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+$('card').innerHTML=[["In one sentence","Court eviction filings in the county, counted by census tract and year."],["Where it came from","County civil court case export, pulled 3 January 2026."],["What each column means","Tract ID, year, number of filings, filings per 100 renter households."],["What I changed","Removed 38 duplicate cases, matched 97% of addresses to a tract. Full change log linked."],["What it can't tell you","Filings are not completed evictions, and informal evictions are not counted."],["How to cite it","Marcus Denice, Eviction filings by census tract, v1.2, 2026."]].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
 const L=[
 {t:"Counts vs. rates",h:"Big numbers can come from big places",p:"A raw count mostly tells you how many people live somewhere. Divide by the population to compare places fairly.",k:"Ask: per how many people?",b:["Show rates","Show counts"],d:[[["Northside",300,"300"],["Riverside",120,"120"]],[["Northside",2,"2%"],["Riverside",6,"6%"]]],m:[320,7]},
 {t:"Check the axis",h:"A chart's starting point changes the story",p:"When the vertical axis starts high instead of at zero, small differences look huge. Look at where the bars begin.",k:"Ask: does the axis start at zero?",b:["Start at zero","Cut the axis"],d:[[["2022",52,"52%"],["2023",54,"54%"],["2024",55,"55%"],["2025",57,"57%"]],[["2022",52,"52%"],["2023",54,"54%"],["2024",55,"55%"],["2025",57,"57%"]]],m:[[50,58],[0,60]]},

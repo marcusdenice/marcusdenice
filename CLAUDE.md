@@ -46,8 +46,8 @@ Header and navigation → hero → audit trail (medallion layers) → services �
 - Replace the hello@yourdomain.org placeholder email.
 - Set up a custom domain (the first choice is marcusdenice.com) under Settings → Pages.
 - Swap the sample data card for Marcus's own documentation formula.
-- Decide whether the site should speak as "we" or "I". It currently uses "we".
 
 ## Rules
+- The site speaks as "I" (Marcus works alone). Keep "we" only for the visitor's own words or things done together with a client.
 - Never invent clients, testimonials, credentials or results.
 - Keep example numbers labeled as examples.
